@@ -112,9 +112,9 @@ export function header(_theme, data) {
   <rect width="${W}" height="${H}" fill="url(#warm)"/>
 
   <text class="semibold in" x="48" y="64" font-size="22" fill="${C.bone}" style="animation-delay:.05s">${esc(given)}</text>
-  <text class="regular in" x="48" y="112" font-size="30" fill="${C.bone}" letter-spacing="-0.4" style="animation-delay:.2s">I build backends that</text>
-  <text class="regular in" x="48" y="148" font-size="30" fill="${C.bone}" letter-spacing="-0.4" style="animation-delay:.2s">survive production.</text>
-  <text class="regular in" x="48" y="184" font-size="15" fill="${C.paper}" fill-opacity="0.82" style="animation-delay:.35s">Full-stack engineer in Sri Lanka, working in Java, Spring Boot, C# and React.</text>
+  <text class="regular in" x="48" y="112" font-size="30" fill="${C.bone}" letter-spacing="-0.4" style="animation-delay:.2s">I build software for shops,</text>
+  <text class="regular in" x="48" y="148" font-size="30" fill="${C.bone}" letter-spacing="-0.4" style="animation-delay:.2s">factories and hospitals.</text>
+  <text class="regular in" x="48" y="184" font-size="15" fill="${C.paper}" fill-opacity="0.82" style="animation-delay:.35s">Founder of Larcode and full-stack engineer in Sri Lanka. Java, Spring Boot, C#, React.</text>
 
   ${surnameMark(surname)}
 

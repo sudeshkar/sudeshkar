@@ -11,7 +11,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-    <img alt="Sathieskumar Sudeshkar. I build backends that survive production. Full-stack engineer in Sri Lanka, working in Java, Spring Boot, C# and React." src="assets/header-light.svg" width="100%">
+    <img alt="Sathieskumar Sudeshkar. I build software for shops, factories and hospitals. Founder of Larcode and full-stack engineer in Sri Lanka. Java, Spring Boot, C#, React." src="assets/header-light.svg" width="100%">
   </picture>
 </p>
 

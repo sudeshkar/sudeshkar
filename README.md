@@ -18,6 +18,8 @@
 <p align="center">
   <a href="https://sudeshkar.tech"><b>Portfolio</b></a>
   &emsp;
+  <a href="https://larcode.com"><b>Larcode</b></a>
+  &emsp;
   <a href="https://sudeshkar.tech/systems"><b>System design labs</b></a>
   &emsp;
   <a href="https://www.linkedin.com/in/sathieskumar-sudeshkar"><b>LinkedIn</b></a>
@@ -35,7 +37,7 @@
 
 <br>
 
-I spend most of my day on the server side: **Java 21 and Spring Boot**, **C# and ASP.NET Core**, and the **React and TypeScript** interfaces that sit on top of them. I'm a Full Stack Developer Trainee at **Variosystems**, building internal business tooling in Blazor WebAssembly, and I hold a BSc (Hons) Computing in Software Engineering, Second Class Upper, from **Cardiff Metropolitan University** (completed November 2025, graduated February 2026).
+I spend most of my day on the server side: **Java 21 and Spring Boot**, **C# and ASP.NET Core**, and the **React and TypeScript** interfaces that sit on top of them. I'm a founder of **[Larcode](https://larcode.com)**, a software studio in Kandy, and a Full Stack Developer Trainee at **Variosystems**, building internal business tooling in Blazor WebAssembly. I hold a BSc (Hons) Computing in Software Engineering, Second Class Upper, from **Cardiff Metropolitan University** (completed November 2025, graduated February 2026).
 
 Outside work I fix things in **[OpenMRS](https://openmrs.org)**, the open-source medical record system that health services in more than 40 countries run on. Seventeen of those changes have been merged so far.
 
@@ -52,6 +54,12 @@ What I care about: layered architecture, REST APIs that are boring to consume, a
     <img alt="GitHub activity: contributions, merged pull requests, commits, active weeks and repositories" src="assets/stats-light.svg" width="100%">
   </picture>
 </p>
+
+## Larcode
+
+**[Larcode](https://larcode.com)** is the software studio I started with [Lahik Ahamed](https://lahik.netlify.app) in 2026. We build websites, online stores, web apps and mobile apps for businesses in Sri Lanka and abroad, along with our own software: **Larcode POS** for shops and restaurants, and **Larcode ERP**, which is in development.
+
+Lahik leads the architecture and the code. I work with clients on what they need, test every release before it goes live, and handle training and support after launch.
 
 ## Merged into OpenMRS
 
@@ -187,6 +195,11 @@ My final-year project: a desktop app that learns when you lose focus and suggest
 | **Tooling** | Git, Docker, GitHub Actions, Maven, Testcontainers, Prometheus and Grafana, Postman, Google Cloud |
 
 ## Experience
+
+**Founder, Client Success and Quality**, [Larcode](https://larcode.com)
+<br><sub>December 2026 to now</sub>
+
+First contact for clients and their requirements, release testing before anything goes live, client training and support, and keeping projects moving.
 
 **Full Stack Software Developer Trainee**, Variosystems
 <br><sub>February 2026 to now</sub>

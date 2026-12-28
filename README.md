@@ -26,6 +26,8 @@
   &emsp;
   <a href="mailto:sudeshkar008sk@gmail.com"><b>Email</b></a>
   &emsp;
+  <a href="https://blog.sudeshkar.tech"><b>Blog</b></a>
+  &emsp;
   <a href="https://medium.com/@sudeshkar008sk"><b>Medium</b></a>
   &emsp;
   <a href="https://sudeshkar.tech/Sathieskumar_Sudeshkar_CV.pdf"><b>CV</b></a>
@@ -180,7 +182,41 @@ My final-year project: a desktop app that learns when you lose focus and suggest
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [DS Sports Shop](https://ds-sports-shop.sudeshkar.tech)
+
+An online cricket bat shop for Sri Lanka, with 27 bats from 14 brands shown in 3D. The finished order goes to the shop on WhatsApp.
+
+`Next.js` `React` `Three.js` `GSAP` `Playwright`
+
+- Turn a bat, see it come apart, and find your size from your height
+- Build your own with a choice of stickers, finish, grip and size
+- Goes live only after its tests pass
+
+[Live site](https://ds-sports-shop.sudeshkar.tech) &emsp; <sub>Source is private</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### [Pavin Gems](https://pavingems.sudeshkar.tech)
+
+A website for a Sri Lankan gemstone seller, with a faceted sapphire ray-traced live in the browser as you scroll.
+
+`Next.js` `TypeScript` `WebGL2` `PostgreSQL` `Drizzle`
+
+- The owner manages stones, photos, videos and price requests from an admin with two-step sign-in
+- Location data is removed from uploaded photos
+- Price requests are saved before they are emailed
+
+[Live site](https://pavingems.sudeshkar.tech) &emsp; <sub>Source is private</sub>
+
+</td>
+</tr>
 </table>
+
+Also: **[Run an LLM locally](https://github.com/sudeshkar/run-llm-locally)**, short Python scripts for Ollama and Hugging Face with 4-bit and 8-bit quantization, and [the guide](https://blog.sudeshkar.tech/blog/how-to-run-llm-locally) that goes with them.
 
 ## Toolkit
 
@@ -238,6 +274,23 @@ Seventeen merged pull requests across ten repositories, from the Java core to th
 </p>
 
 ## Writing
+
+I write about AI engineering and backend development at **[blog.sudeshkar.tech](https://blog.sudeshkar.tech)**.
+
+**[Anthropic Rattle Explained: Can AI-Written Code Be Proven Correct?](https://blog.sudeshkar.tech/blog/anthropic-rattle-explained-can-ai-written-code-be-proven-correct)**
+<br>Rattle is a research-preview language that proves AI-written code correct instead of only testing it. What it is and what to expect from it.
+
+**[Prompt Engineering Is Dead? Meet Spec-Driven Development](https://blog.sudeshkar.tech/blog/prompt-engineering-is-dead-meet-spec-driven-development)**
+<br>Why prompting alone breaks real codebases, how writing the spec first fixes that, and how to start with OpenSpec.
+
+**[How to Run an LLM Locally: Ollama and Hugging Face Guide](https://blog.sudeshkar.tech/blog/how-to-run-llm-locally)**
+<br>Running a model on your own laptop, with setup steps, Python scripts, quantization explained simply and a repo to copy.
+
+**[AI Engineering Terms Explained: RAG, MCP, AI Agents and More](https://blog.sudeshkar.tech/blog/ai-engineering-terms)**
+<br>Nineteen terms in simple English, from RAG and MCP to fine-tuning, embeddings and evals, with real examples.
+
+**[Google RSI Explained: Harness Engineering, SIM and the Future of AI Agents](https://blog.sudeshkar.tech/blog/google-rsi-harness-engineering)**
+<br>Notes on Google's recursive self-improvement paper: what a harness is, how Self-Improvement Memory works and what the results show.
 
 **[Jev, and the RAG decisions that never needed an LLM](https://www.linkedin.com/posts/sathieskumar-sudeshkar_rag-llm-aiengineering-activity-7507462983028125696-xYVL)**
 <br>A corrective RAG loop makes six yes/no calls per question. I moved them off the LLM and left it the one job it was needed for: 0.75 LLM calls per question.

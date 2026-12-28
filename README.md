@@ -129,7 +129,8 @@ A corrective RAG pipeline where the yes/no decisions (is this question answerabl
 
 `Python` `BM25` `Groq` `Streamlit`
 
-- About 7x fewer LLM calls than the LLM-judge baseline
+- About 7x fewer LLM calls than the LLM-judge baseline in an 8-question test
+- Jev is in early access, so the gates run on a stand-in until I have an API key
 - Many questions are settled before they reach the generative model
 - A Streamlit inspector shows each gate's verdict for every question
 
@@ -293,7 +294,7 @@ I write about AI engineering and backend development at **[blog.sudeshkar.tech](
 <br>Notes on Google's recursive self-improvement paper: what a harness is, how Self-Improvement Memory works and what the results show.
 
 **[Jev, and the RAG decisions that never needed an LLM](https://www.linkedin.com/posts/sathieskumar-sudeshkar_rag-llm-aiengineering-activity-7507462983028125696-xYVL)**
-<br>A corrective RAG loop makes six yes/no calls per question. I moved them off the LLM and left it the one job it was needed for: 0.75 LLM calls per question.
+<br>A corrective RAG loop makes six yes/no calls per question. I moved them off the LLM and left it the one job it was needed for: 0.75 LLM calls per question in a small test, with the Jev gates stubbed until I have access.
 
 **[I Got to the Fish Market Too Late. So I Built a Backend.](https://medium.com/@sudeshkar008sk/i-got-to-the-fish-market-too-late-so-i-built-a-backend-ca8b8b8d623e)**
 <br>How a late Sunday in Kandy became FreshLink, and the concurrency bugs, IDOR fixes and rollback surprises that 99 tests caught.

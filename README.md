@@ -37,7 +37,7 @@
 
 <br>
 
-I spend most of my day on the server side: **Java 21 and Spring Boot**, **C# and ASP.NET Core**, and the **React and TypeScript** interfaces that sit on top of them. I'm a founder of **[Larcode](https://larcode.com)**, a software studio in Kandy, and a Full Stack Developer Trainee at **Variosystems**, building internal business tooling in Blazor WebAssembly. I hold a BSc (Hons) Computing in Software Engineering, Second Class Upper, from **Cardiff Metropolitan University** (completed November 2025, graduated February 2026).
+I spend most of my day on the server side: **Java 21 and Spring Boot**, **C# and ASP.NET Core**, and the **React and TypeScript** interfaces that sit on top of them. I'm a founder of **[Larcode](https://larcode.com)**, a software studio in Kandy. I hold a BSc (Hons) Computing in Software Engineering, Second Class Upper, from **Cardiff Metropolitan University** (completed November 2025, graduated February 2026).
 
 Outside work I fix things in **[OpenMRS](https://openmrs.org)**, the open-source medical record system that health services in more than 40 countries run on. Seventeen of those changes have been merged so far.
 
